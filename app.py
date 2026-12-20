@@ -627,6 +627,21 @@ def supabase_request(path, method="POST", payload=None, token=None, params=None,
         return None
 
 
+def check_supabase_database():
+    """Check that the Supabase REST/PostgREST database API is reachable without reading data."""
+    if not SUPABASE:
+        return False
+    try:
+        response = requests.head(
+            f"{SUPABASE['url']}/rest/v1/",
+            headers={"apikey": SUPABASE["anon_key"]},
+            timeout=5,
+        )
+        return response.ok
+    except requests.RequestException:
+        return False
+
+
 def response_error(response, fallback):
     if response is None:
         return "Could not connect to the account service. Check your internet connection and try again."
@@ -717,10 +732,17 @@ def course_selector(location):
 
 
 def show_auth_page():
+    # One lightweight database connectivity check per Streamlit session, before login UI.
+    if "_supabase_health_ok" not in st.session_state:
+        st.session_state["_supabase_health_ok"] = check_supabase_database()
     if "selected_course" not in st.session_state:
         st.session_state.selected_course = "hr"
         st.session_state.course_selection_touched = False
     course_selector("login")
+    if st.session_state["_supabase_health_ok"]:
+        st.caption("Account database connection: available")
+    else:
+        st.caption("Account database connection: unavailable")
     course = COURSES.get(st.session_state.selected_course, COURSES["hr"])
     st.markdown(f'<div class="hero"><div class="eyebrow">{course["flag"]} {course["name"]} Quest</div><h1>Your own learning journey.</h1><p>Create an account or sign in to keep your course progress private and synced.</p></div>', unsafe_allow_html=True)
     if st.session_state.get("auth_message"):
