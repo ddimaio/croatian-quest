@@ -1,0 +1,118 @@
+{
+  "id": "lesson-34-comparisons",
+  "number": 34,
+  "title": "Compare places and prices",
+  "topic": "Comparative adjectives",
+  "lesson_type": "grammar",
+  "difficulty": 5,
+  "level": "A1+",
+  "description": "Compare size, distance, quality, and price.",
+  "vocabulary": [
+    {
+      "hr": "Veći",
+      "en": "Bigger"
+    },
+    {
+      "hr": "Manji",
+      "en": "Smaller"
+    },
+    {
+      "hr": "Skuplji",
+      "en": "More expensive"
+    },
+    {
+      "hr": "Jeftiniji",
+      "en": "Cheaper"
+    },
+    {
+      "hr": "Bliže",
+      "en": "Closer"
+    },
+    {
+      "hr": "Dalje",
+      "en": "Farther"
+    },
+    {
+      "hr": "Bolji",
+      "en": "Better"
+    },
+    {
+      "hr": "Nego",
+      "en": "Than"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “Veći” mean?",
+      "options": [
+        "Bigger",
+        "Smaller",
+        "More expensive",
+        "Cheaper"
+      ],
+      "answer": "Bigger"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "Smaller",
+      "answer": "Manji"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "Skuplji",
+      "answer": "More expensive"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Ovaj hotel je ___ nego onaj. (This hotel is cheaper than that one.)",
+      "answer": "jeftiniji"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “The station is closer than the hotel.”",
+      "words": [
+        "nego",
+        "hotel.",
+        "bliže",
+        "je",
+        "Stanica"
+      ],
+      "answer": [
+        "Stanica",
+        "je",
+        "bliže",
+        "nego",
+        "hotel."
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Say: Ovaj restoran je bolji.",
+      "answer": "Ovaj restoran je bolji."
+    },
+    {
+      "type": "comprehension",
+      "passage": "Hotel A je skuplji od Hotela B, ali je bliže centru. Restoran B je jeftiniji.",
+      "prompt": "Which hotel is closer to the center?",
+      "options": [
+        "Hotel A",
+        "Hotel B",
+        "They are equally close"
+      ],
+      "answer": "Hotel A"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Ana: Je li ovaj hotel dobar?\nLuka: Da, ali drugi je jeftiniji.\nAna: Je li daleko od centra?\nLuka: Nije. Ovaj je bliže.",
+      "prompt": "Which hotel is cheaper?",
+      "options": [
+        "The other hotel",
+        "This hotel",
+        "Neither hotel"
+      ],
+      "answer": "The other hotel"
+    }
+  ],
+  "grammar_note": "Common comparative forms include veći (bigger), manji (smaller), bolji (better), skuplji (more expensive), and jeftiniji (cheaper). Use nego for “than”: Ovaj hotel je jeftiniji nego onaj."
+}
