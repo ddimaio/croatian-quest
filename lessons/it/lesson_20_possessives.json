@@ -1,0 +1,118 @@
+{
+  "id": "it-lesson-20-possessives",
+  "number": 20,
+  "title": "Whose things are these?",
+  "topic": "Possessives with articles",
+  "lesson_type": "grammar",
+  "difficulty": 4,
+  "level": "A1",
+  "description": "Use common possessive forms with family members and objects.",
+  "vocabulary": [
+    {
+      "hr": "Il mio libro",
+      "en": "My book"
+    },
+    {
+      "hr": "La mia casa",
+      "en": "My house"
+    },
+    {
+      "hr": "Il tuo telefono",
+      "en": "Your phone"
+    },
+    {
+      "hr": "La tua borsa",
+      "en": "Your bag"
+    },
+    {
+      "hr": "Nostro",
+      "en": "Our (masculine)"
+    },
+    {
+      "hr": "Nostra",
+      "en": "Our (feminine)"
+    },
+    {
+      "hr": "Suo",
+      "en": "His / her (masculine)"
+    },
+    {
+      "hr": "Di chi?",
+      "en": "Whose?"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “Il mio libro” mean?",
+      "options": [
+        "My book",
+        "My house",
+        "Your phone",
+        "Your bag"
+      ],
+      "answer": "My book"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "My house",
+      "answer": "La mia casa"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "Il tuo telefono",
+      "answer": "Your phone"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Questa è ___ casa. (This is my house.)",
+      "answer": "la mia"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “This is my book.”",
+      "words": [
+        "libro.",
+        "mio",
+        "il",
+        "Questo",
+        "è"
+      ],
+      "answer": [
+        "Questo",
+        "è",
+        "il",
+        "mio",
+        "libro."
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Say: Questa è la mia borsa.",
+      "answer": "Questa è la mia borsa."
+    },
+    {
+      "type": "comprehension",
+      "passage": "La casa di Anna è grande. Il suo libro è sul tavolo e la sua borsa è vicino alla porta.",
+      "prompt": "Where is Anna's book?",
+      "options": [
+        "On the table",
+        "By the door",
+        "In the car"
+      ],
+      "answer": "On the table"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Anna: Di chi è questo telefono?\nLuca: È il mio.\nAnna: E questa borsa?\nLuca: È la mia borsa.",
+      "prompt": "Whose bag is it?",
+      "options": [
+        "Luca's",
+        "Anna's",
+        "The teacher's"
+      ],
+      "answer": "Luca's"
+    }
+  ],
+  "grammar_note": "Italian possessives usually agree with the noun and are used with an article: il mio libro (my book), la mia casa (my house), i tuoi amici (your friends). Family terms often omit the article in the singular: mia sorella."
+}
