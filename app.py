@@ -544,8 +544,32 @@ def record_study_day():
 
 
 def due_cards():
+    """Return due vocabulary, oldest due items first, prioritizing lapses on ties."""
     now = now_utc()
-    return sorted([(key, card) for key, card in st.session_state.cards.items() if datetime.fromisoformat(card["due_at"]) <= now], key=lambda pair: pair[1]["due_at"])
+    due = [
+        (key, card)
+        for key, card in st.session_state.cards.items()
+        if datetime.fromisoformat(card["due_at"]) <= now
+    ]
+    return sorted(
+        due,
+        key=lambda pair: (
+            pair[1]["due_at"],
+            -int(pair[1].get("lapses", 0)),
+            int(pair[1].get("reps", 0)),
+        ),
+    )
+
+
+def review_card_limit(lesson_id=None):
+    """Keep spaced-repetition cards within ten total review questions."""
+    lesson = st.session_state.lessons.get(lesson_id) if lesson_id else None
+    dialogue_question = (
+        lesson.get("dialogue", {}).get("question")
+        if isinstance(lesson, dict) and isinstance(lesson.get("dialogue"), dict)
+        else None
+    )
+    return 9 if isinstance(dialogue_question, dict) else 10
 
 
 def review_uses_typing(card):
@@ -624,7 +648,8 @@ def begin_review(lesson_id=None):
     st.session_state.active_review_lesson = lesson_id
     st.session_state.index = 0
     st.session_state.checked = None
-    st.session_state.review_queue = [key for key, _ in due_cards()]
+    limit = review_card_limit(lesson_id)
+    st.session_state.review_queue = [key for key, _ in due_cards()[:limit]]
     st.session_state.review_index = 0
     st.session_state.review_revealed = False
     st.session_state.review_correct = None
@@ -1392,7 +1417,11 @@ if st.session_state.page == "home":
 elif st.session_state.page == "review":
     due = due_cards()
     # Keep the review batch from the moment the session began; words added after that wait for the next batch.
-    queue = st.session_state.review_queue
+    queue_limit = review_card_limit(st.session_state.active_review_lesson)
+    queue = st.session_state.review_queue[:queue_limit]
+    if len(st.session_state.review_queue) > queue_limit:
+        st.session_state.review_queue = queue
+        st.session_state.review_index = min(st.session_state.review_index, len(queue))
     title = "Course-wide spaced repetition"
     if st.session_state.active_review_lesson:
         active_lesson = st.session_state.lessons[st.session_state.active_review_lesson]
