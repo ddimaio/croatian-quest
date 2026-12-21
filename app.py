@@ -1466,15 +1466,28 @@ elif st.session_state.page == "review":
             target_language = COURSES.get(active_course, COURSES["hr"])["name"]
             st.caption(f"Type the {target_language} word" if typing_mode else f"Choose the {target_language} word")
             if not st.session_state.review_revealed:
+                dont_know_submitted = False
                 if typing_mode:
                     with st.form(f"review_answer_form_{idx}"):
                         response = st.text_input("Your answer", key=f"answer_review_{idx}", label_visibility="collapsed", placeholder=f"Type in {target_language}…")
-                        submitted = st.form_submit_button("Check answer", type="primary", use_container_width=True)
+                        check_col, unknown_col = st.columns(2)
+                        with check_col:
+                            submitted = st.form_submit_button("Check answer", type="primary", use_container_width=True)
+                        with unknown_col:
+                            dont_know_submitted = st.form_submit_button("I don't know", use_container_width=True)
                 else:
                     options = review_choices(key, card, st.session_state.cards, idx)
                     response = st.radio(f"Choose the {target_language} translation", options, key=f"choice_review_{idx}", index=None, label_visibility="collapsed")
-                    submitted = st.button("Check answer", key=f"check_review_{idx}", type="primary", use_container_width=True, disabled=response is None)
-                if submitted:
+                    check_col, unknown_col = st.columns(2)
+                    with check_col:
+                        submitted = st.button("Check answer", key=f"check_review_{idx}", type="primary", use_container_width=True, disabled=response is None)
+                    with unknown_col:
+                        dont_know_submitted = st.button("I don't know", key=f"unknown_review_{idx}", use_container_width=True)
+                if dont_know_submitted:
+                    st.session_state.review_correct = None
+                    st.session_state.review_revealed = True
+                    save_progress(); st.rerun()
+                elif submitted:
                     if not response or not response.strip():
                         st.warning("Type an answer or choose an option first.")
                     else:
@@ -1494,8 +1507,8 @@ elif st.session_state.page == "review":
                     st.info(f"Answer: **{card['hr']}**")
                 st.markdown(f"### {html.escape(card['hr'])}")
                 pronunciation_button(card["hr"], f"review-{idx}")
-                if st.session_state.review_correct is False:
-                    # A wrong answer is automatically scheduled as "Again".
+                if st.session_state.review_correct is not True:
+                    # Wrong or unknown answers are automatically scheduled as "Again".
                     rating_options = [("again", "Continue")]
                 else:
                     st.caption("How well did you remember it?")
