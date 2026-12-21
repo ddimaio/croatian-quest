@@ -70,14 +70,18 @@
     },
     {
       "type": "reorder_words",
-      "prompt": "Build: “Where is the elevator?”",
+      "prompt": "Build: “Where is the elevator, please?”",
       "words": [
-        "l'ascensore?",
-        "Dov'è"
+        "l'ascensore,",
+        "per",
+        "Dov'è",
+        "favore?"
       ],
       "answer": [
         "Dov'è",
-        "l'ascensore?"
+        "l'ascensore,",
+        "per",
+        "favore?"
       ]
     },
     {
