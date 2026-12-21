@@ -1,0 +1,112 @@
+{
+  "id": "lesson-32-health",
+  "number": 32,
+  "title": "At the pharmacy",
+  "topic": "Health and simple symptoms",
+  "lesson_type": "vocabulary",
+  "difficulty": 5,
+  "level": "A1+",
+  "description": "Describe a common symptom and ask for help at a pharmacy.",
+  "vocabulary": [
+    {
+      "hr": "Boli me glava",
+      "en": "My head hurts"
+    },
+    {
+      "hr": "Boli me grlo",
+      "en": "My throat hurts"
+    },
+    {
+      "hr": "Liječnik",
+      "en": "Doctor"
+    },
+    {
+      "hr": "Ljekarna",
+      "en": "Pharmacy"
+    },
+    {
+      "hr": "Trebam pomoć",
+      "en": "I need help"
+    },
+    {
+      "hr": "Imam temperaturu",
+      "en": "I have a fever"
+    },
+    {
+      "hr": "Lijek",
+      "en": "Medicine"
+    },
+    {
+      "hr": "Recept",
+      "en": "Prescription"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “Boli me glava” mean?",
+      "options": [
+        "My head hurts",
+        "My throat hurts",
+        "Doctor",
+        "Pharmacy"
+      ],
+      "answer": "My head hurts"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "My throat hurts",
+      "answer": "Boli me grlo"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "Liječnik",
+      "answer": "Doctor"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Boli me ___. (My throat hurts.)",
+      "answer": "grlo"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “I need medicine.”",
+      "words": [
+        "lijek.",
+        "Trebam"
+      ],
+      "answer": [
+        "Trebam",
+        "lijek."
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Say: Trebam pomoć, molim.",
+      "answer": "Trebam pomoć, molim."
+    },
+    {
+      "type": "comprehension",
+      "passage": "Mia ima temperaturu i boli je grlo. Odlazi liječniku, a zatim u ljekarnu po lijek.",
+      "prompt": "Where does Mia go after the doctor?",
+      "options": [
+        "To the pharmacy",
+        "To the station",
+        "To the restaurant"
+      ],
+      "answer": "To the pharmacy"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Pacijent: Dobar dan. Boli me grlo i imam temperaturu.\nLjekarnik: Imate li recept?\nPacijent: Nemam. Trebam pomoć.\nLjekarnik: Razgovarajte s liječnikom, molim.",
+      "prompt": "What hurts?",
+      "options": [
+        "The patient's throat",
+        "The patient's hand",
+        "The patient's back"
+      ],
+      "answer": "The patient's throat"
+    }
+  ],
+  "grammar_note": "For a common symptom, use Boli me + body part: Boli me glava (My head hurts). Trebam means I need; trebam lijek (I need medicine)."
+}
