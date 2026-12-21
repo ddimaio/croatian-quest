@@ -1,0 +1,120 @@
+{
+  "id": "it-lesson-25-comparisons",
+  "number": 25,
+  "title": "Compare places and prices",
+  "topic": "Comparatives",
+  "lesson_type": "grammar",
+  "difficulty": 5,
+  "level": "A1+",
+  "description": "Compare size, distance, quality, and price.",
+  "vocabulary": [
+    {
+      "hr": "Più grande",
+      "en": "Bigger"
+    },
+    {
+      "hr": "Più piccolo",
+      "en": "Smaller"
+    },
+    {
+      "hr": "Più caro",
+      "en": "More expensive"
+    },
+    {
+      "hr": "Meno caro",
+      "en": "Cheaper / less expensive"
+    },
+    {
+      "hr": "Più vicino",
+      "en": "Closer"
+    },
+    {
+      "hr": "Più lontano",
+      "en": "Farther"
+    },
+    {
+      "hr": "Migliore",
+      "en": "Better"
+    },
+    {
+      "hr": "Di",
+      "en": "Than / of"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “Più grande” mean?",
+      "options": [
+        "Bigger",
+        "Smaller",
+        "More expensive",
+        "Cheaper / less expensive"
+      ],
+      "answer": "Bigger"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "Smaller",
+      "answer": "Più piccolo"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "Più caro",
+      "answer": "More expensive"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Questo hotel è ___ caro di quello. (This hotel is less expensive than that one.)",
+      "answer": "meno"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “The station is closer than the hotel.”",
+      "words": [
+        "dell'hotel.",
+        "vicina",
+        "è",
+        "La",
+        "stazione",
+        "più"
+      ],
+      "answer": [
+        "La",
+        "stazione",
+        "è",
+        "più",
+        "vicina",
+        "dell'hotel."
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Say: Questo ristorante è migliore.",
+      "answer": "Questo ristorante è migliore."
+    },
+    {
+      "type": "comprehension",
+      "passage": "L'Hotel A è più caro dell'Hotel B, ma è più vicino al centro. Il ristorante B è meno caro.",
+      "prompt": "Which hotel is closer to the center?",
+      "options": [
+        "Hotel A",
+        "Hotel B",
+        "They are equally close"
+      ],
+      "answer": "Hotel A"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Anna: Ti piace questo hotel?\nLuca: Sì, ma l'altro è meno caro.\nAnna: È lontano dal centro?\nLuca: No, questo è più vicino.",
+      "prompt": "Which hotel is less expensive?",
+      "options": [
+        "The other hotel",
+        "This hotel",
+        "Neither hotel"
+      ],
+      "answer": "The other hotel"
+    }
+  ],
+  "grammar_note": "For many comparisons, use più (more) or meno (less) + adjective + di: più grande di (bigger than), meno caro di (less expensive than). Megliore is “better” and peggiore is “worse.”"
+}
