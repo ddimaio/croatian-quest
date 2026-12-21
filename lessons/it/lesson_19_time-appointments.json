@@ -1,0 +1,117 @@
+{
+  "id": "it-lesson-19-time-appointments",
+  "number": 19,
+  "title": "Set a time to meet",
+  "topic": "Times and appointments",
+  "lesson_type": "vocabulary",
+  "difficulty": 4,
+  "level": "A1",
+  "description": "Arrange an appointment and say when you are available.",
+  "vocabulary": [
+    {
+      "hr": "Oggi",
+      "en": "Today"
+    },
+    {
+      "hr": "Domani",
+      "en": "Tomorrow"
+    },
+    {
+      "hr": "A che ora?",
+      "en": "At what time?"
+    },
+    {
+      "hr": "Di mattina",
+      "en": "In the morning"
+    },
+    {
+      "hr": "Di pomeriggio",
+      "en": "In the afternoon"
+    },
+    {
+      "hr": "Di sera",
+      "en": "In the evening"
+    },
+    {
+      "hr": "Appuntamento",
+      "en": "Appointment"
+    },
+    {
+      "hr": "Ci vediamo",
+      "en": "See you"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “Oggi” mean?",
+      "options": [
+        "Today",
+        "Tomorrow",
+        "At what time?",
+        "In the morning"
+      ],
+      "answer": "Today"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "Tomorrow",
+      "answer": "Domani"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "A che ora?",
+      "answer": "At what time?"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Ci vediamo ___! (See you tomorrow!)",
+      "answer": "domani"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “See you tomorrow at eight.”",
+      "words": [
+        "otto.",
+        "alle",
+        "domani",
+        "Ci",
+        "vediamo"
+      ],
+      "answer": [
+        "Ci",
+        "vediamo",
+        "domani",
+        "alle",
+        "otto."
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Say: Ci vediamo domani alle otto.",
+      "answer": "Ci vediamo domani alle otto."
+    },
+    {
+      "type": "comprehension",
+      "passage": "Anna ha un appuntamento domani mattina alle nove. Oggi lavora fino alle cinque.",
+      "prompt": "When is Anna's appointment?",
+      "options": [
+        "Tomorrow morning",
+        "This evening",
+        "This afternoon"
+      ],
+      "answer": "Tomorrow morning"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Anna: Hai tempo domani?\nLuca: Sì. A che ora?\nAnna: Alle otto di sera.\nLuca: Va bene. Ci vediamo domani!",
+      "prompt": "When will Anna and Luca meet?",
+      "options": [
+        "Tomorrow at eight in the evening",
+        "Today at nine",
+        "Tomorrow morning"
+      ],
+      "answer": "Tomorrow at eight in the evening"
+    }
+  ]
+}
