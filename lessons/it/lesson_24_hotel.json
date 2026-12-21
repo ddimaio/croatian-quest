@@ -1,0 +1,112 @@
+{
+  "id": "it-lesson-24-hotel",
+  "number": 24,
+  "title": "Check into a hotel",
+  "topic": "Accommodation and travel",
+  "lesson_type": "vocabulary",
+  "difficulty": 5,
+  "level": "A1+",
+  "description": "Talk about a reservation, a room, and hotel facilities.",
+  "vocabulary": [
+    {
+      "hr": "La prenotazione",
+      "en": "The reservation"
+    },
+    {
+      "hr": "La camera",
+      "en": "The room"
+    },
+    {
+      "hr": "La chiave",
+      "en": "The key"
+    },
+    {
+      "hr": "Una notte",
+      "en": "One night"
+    },
+    {
+      "hr": "La colazione è inclusa",
+      "en": "Breakfast is included"
+    },
+    {
+      "hr": "Il documento",
+      "en": "The ID document"
+    },
+    {
+      "hr": "L'ascensore",
+      "en": "The elevator"
+    },
+    {
+      "hr": "Dov'è…?",
+      "en": "Where is…?"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “La prenotazione” mean?",
+      "options": [
+        "The reservation",
+        "The room",
+        "The key",
+        "One night"
+      ],
+      "answer": "The reservation"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "The room",
+      "answer": "La camera"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "La chiave",
+      "answer": "The key"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Ho una ___ per una notte. (I have a reservation for one night.)",
+      "answer": "prenotazione"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “Where is the elevator?”",
+      "words": [
+        "l'ascensore?",
+        "è",
+        "Dov'"
+      ],
+      "answer": [
+        "Dov'è",
+        "l'ascensore?"
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Ask: La colazione è inclusa?",
+      "answer": "La colazione è inclusa?"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Sara ha una prenotazione per una notte. Riceve la chiave della camera 12. La colazione è inclusa.",
+      "prompt": "How long is Sara staying?",
+      "options": [
+        "One night",
+        "One week",
+        "Two nights"
+      ],
+      "answer": "One night"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Ospite: Buonasera. Ho una prenotazione a nome Rossi.\nReceptionist: Benvenuta. Ecco la chiave.\nOspite: Grazie. La colazione è inclusa?\nReceptionist: Sì, è inclusa.",
+      "prompt": "What does the receptionist give the guest?",
+      "options": [
+        "A key",
+        "A menu",
+        "A ticket"
+      ],
+      "answer": "A key"
+    }
+  ]
+}
