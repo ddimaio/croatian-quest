@@ -1399,6 +1399,9 @@ elif st.session_state.page == "review":
         title = f"{active_lesson['number']:02d} · {active_lesson['title']}"
     st.markdown(f'<div class="hero"><div class="eyebrow">{title}</div><h1>Bring words back<br>at the right time.</h1><p>Type well-known words; choose from options while they’re still new.</p></div>', unsafe_allow_html=True)
     idx = st.session_state.review_index
+    if st.session_state.active_review_lesson and idx == 0:
+        review_lesson = st.session_state.lessons[st.session_state.active_review_lesson]
+        render_opening_dialogue(review_lesson, st.session_state.lessons, COURSES.get(active_course, COURSES["hr"])["name"])
     if idx >= len(queue):
         active_lesson = st.session_state.lessons.get(st.session_state.active_review_lesson)
         dialogue = active_lesson.get("dialogue") if active_lesson else None
