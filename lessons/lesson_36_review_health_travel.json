@@ -1,0 +1,42 @@
+{
+  "id": "lesson-36-review-health-travel",
+  "number": 36,
+  "title": "Review: travel and everyday needs",
+  "topic": "Cumulative review",
+  "lesson_type": "review",
+  "difficulty": 5,
+  "level": "A1+",
+  "description": "Review due words from the course and understand a travel situation.",
+  "vocabulary": [],
+  "exercises": [],
+  "dialogue": {
+    "context": "A traveler checks into a hotel and asks for help.",
+    "lines": [
+      {
+        "speaker": "Gost",
+        "text": "Imam rezervaciju za jednu noć."
+      },
+      {
+        "speaker": "Recepcionar",
+        "text": "Dobro došli. Doručak je uključen."
+      },
+      {
+        "speaker": "Gost",
+        "text": "Hvala. Gdje je ljekarna?"
+      },
+      {
+        "speaker": "Recepcionar",
+        "text": "Blizu je. Idite ravno pa desno."
+      }
+    ],
+    "question": {
+      "prompt": "What is included with the stay?",
+      "options": [
+        "Breakfast",
+        "Lunch",
+        "A train ticket"
+      ],
+      "answer": "Breakfast"
+    }
+  }
+}
