@@ -1,0 +1,117 @@
+{
+  "id": "lesson-30-restaurant",
+  "number": 30,
+  "title": "Order a meal",
+  "topic": "Restaurant food and polite requests",
+  "lesson_type": "vocabulary",
+  "difficulty": 5,
+  "level": "A1+",
+  "description": "Order food, ask for the menu, and request the bill.",
+  "vocabulary": [
+    {
+      "hr": "Jelovnik",
+      "en": "Menu"
+    },
+    {
+      "hr": "Juha",
+      "en": "Soup"
+    },
+    {
+      "hr": "Glavno jelo",
+      "en": "Main course"
+    },
+    {
+      "hr": "Salata",
+      "en": "Salad"
+    },
+    {
+      "hr": "Bez mesa",
+      "en": "Without meat"
+    },
+    {
+      "hr": "Voda, molim",
+      "en": "Water, please"
+    },
+    {
+      "hr": "Mogu dobiti…?",
+      "en": "May I have…?"
+    },
+    {
+      "hr": "Račun, molim",
+      "en": "The bill, please"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “Jelovnik” mean?",
+      "options": [
+        "Menu",
+        "Soup",
+        "Main course",
+        "Salad"
+      ],
+      "answer": "Menu"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "Soup",
+      "answer": "Juha"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "Glavno jelo",
+      "answer": "Main course"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Mogu dobiti ___, molim? (May I have the menu, please?)",
+      "answer": "jelovnik"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “One soup and water, please.”",
+      "words": [
+        "molim.",
+        "vodu",
+        "i",
+        "juhu,",
+        "Jednu"
+      ],
+      "answer": [
+        "Jednu",
+        "juhu,",
+        "i",
+        "vodu",
+        "molim."
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Order politely: Mogu dobiti jelovnik, molim?",
+      "answer": "Mogu dobiti jelovnik, molim?"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Marko naručuje juhu i salatu. Ne jede meso, pa bira glavno jelo bez mesa.",
+      "prompt": "What does Marko order?",
+      "options": [
+        "Soup and salad",
+        "Meat and potatoes",
+        "Fish and rice"
+      ],
+      "answer": "Soup and salad"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Gost: Dobar dan. Mogu dobiti jelovnik?\nKonobar: Naravno. Što želite?\nGost: Juhu i salatu, molim. Bez mesa.\nKonobar: Želite li vodu?\nGost: Da, molim. I račun na kraju.",
+      "prompt": "What does the guest ask for first?",
+      "options": [
+        "The menu",
+        "The bill",
+        "A dessert"
+      ],
+      "answer": "The menu"
+    }
+  ]
+}
