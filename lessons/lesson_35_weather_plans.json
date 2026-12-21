@@ -1,0 +1,113 @@
+{
+  "id": "lesson-35-weather-plans",
+  "number": 35,
+  "title": "Weather and weekend plans",
+  "topic": "Weather and making plans",
+  "lesson_type": "vocabulary",
+  "difficulty": 5,
+  "level": "A1+",
+  "description": "Describe the weather and make a simple plan.",
+  "vocabulary": [
+    {
+      "hr": "Vrijeme",
+      "en": "Weather"
+    },
+    {
+      "hr": "Sunčano",
+      "en": "Sunny"
+    },
+    {
+      "hr": "Oblačno",
+      "en": "Cloudy"
+    },
+    {
+      "hr": "Pada kiša",
+      "en": "It is raining"
+    },
+    {
+      "hr": "Hladno",
+      "en": "Cold"
+    },
+    {
+      "hr": "Toplo",
+      "en": "Warm"
+    },
+    {
+      "hr": "Vjetrovito",
+      "en": "Windy"
+    },
+    {
+      "hr": "Možda",
+      "en": "Maybe"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “Vrijeme” mean?",
+      "options": [
+        "Weather",
+        "Sunny",
+        "Cloudy",
+        "It is raining"
+      ],
+      "answer": "Weather"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "Sunny",
+      "answer": "Sunčano"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "Oblačno",
+      "answer": "Cloudy"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Danas ___ kiša. (It is raining today.)",
+      "answer": "pada"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “Maybe we will go tomorrow.”",
+      "words": [
+        "sutra.",
+        "Možda",
+        "idemo"
+      ],
+      "answer": [
+        "Možda",
+        "idemo",
+        "sutra."
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Say: Danas je sunčano i toplo.",
+      "answer": "Danas je sunčano i toplo."
+    },
+    {
+      "type": "comprehension",
+      "passage": "Danas je oblačno i hladno. Sutra će biti sunčano, pa Ana želi ići na plažu.",
+      "prompt": "What will the weather be like tomorrow?",
+      "options": [
+        "Sunny",
+        "Windy",
+        "Rainy"
+      ],
+      "answer": "Sunny"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Luka: Kakvo je vrijeme danas?\nAna: Oblačno je i pada kiša.\nLuka: A sutra?\nAna: Možda će biti sunčano. Možemo ići u šetnju.",
+      "prompt": "What might they do tomorrow?",
+      "options": [
+        "Go for a walk",
+        "Visit a doctor",
+        "Check into a hotel"
+      ],
+      "answer": "Go for a walk"
+    }
+  ]
+}
