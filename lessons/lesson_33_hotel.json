@@ -1,0 +1,113 @@
+{
+  "id": "lesson-33-hotel",
+  "number": 33,
+  "title": "Check in at a hotel",
+  "topic": "Accommodation and travel",
+  "lesson_type": "vocabulary",
+  "difficulty": 5,
+  "level": "A1+",
+  "description": "Talk about a reservation, a room, and hotel facilities.",
+  "vocabulary": [
+    {
+      "hr": "Rezervacija",
+      "en": "Reservation"
+    },
+    {
+      "hr": "Soba",
+      "en": "Room"
+    },
+    {
+      "hr": "Ključ",
+      "en": "Key"
+    },
+    {
+      "hr": "Jedno noćenje",
+      "en": "One night"
+    },
+    {
+      "hr": "Doručak je uključen",
+      "en": "Breakfast is included"
+    },
+    {
+      "hr": "Osobna iskaznica",
+      "en": "ID card"
+    },
+    {
+      "hr": "Dizalo",
+      "en": "Elevator"
+    },
+    {
+      "hr": "Gdje je…?",
+      "en": "Where is…?"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “Rezervacija” mean?",
+      "options": [
+        "Reservation",
+        "Room",
+        "Key",
+        "One night"
+      ],
+      "answer": "Reservation"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "Room",
+      "answer": "Soba"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "Ključ",
+      "answer": "Key"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Imam ___ za jednu noć. (I have a reservation for one night.)",
+      "answer": "rezervaciju"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “Where is the elevator?”",
+      "words": [
+        "dizalo?",
+        "je",
+        "Gdje"
+      ],
+      "answer": [
+        "Gdje",
+        "je",
+        "dizalo?"
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Ask: Doručak je uključen?",
+      "answer": "Doručak je uključen?"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Petar ima rezervaciju za jednu noć. Dobiva ključ od sobe 12. Doručak je uključen.",
+      "prompt": "How long is Petar staying?",
+      "options": [
+        "One night",
+        "One week",
+        "Two nights"
+      ],
+      "answer": "One night"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Gost: Dobar dan. Imam rezervaciju na ime Kovač.\nRecepcionar: Dobro došli. Evo vašeg ključa.\nGost: Hvala. Je li doručak uključen?\nRecepcionar: Da, poslužujemo ga ujutro.",
+      "prompt": "What does the receptionist give the guest?",
+      "options": [
+        "A room key",
+        "A menu",
+        "A ticket"
+      ],
+      "answer": "A room key"
+    }
+  ]
+}
