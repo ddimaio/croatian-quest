@@ -1424,9 +1424,10 @@ elif st.session_state.page == "review":
                     "Choose one",
                     question["options"],
                     key=f"review_dialogue_choice_{active_lesson['id']}",
+                    index=None,
                     label_visibility="collapsed",
                 )
-                if st.button("Check answer", type="primary", use_container_width=True):
+                if st.button("Check answer", type="primary", use_container_width=True, disabled=response is None):
                     correct = normalize(response) == normalize(question["answer"])
                     st.session_state.checked = {"correct": correct, "given": response}
                     if correct:
@@ -1471,10 +1472,10 @@ elif st.session_state.page == "review":
                         submitted = st.form_submit_button("Check answer", type="primary", use_container_width=True)
                 else:
                     options = review_choices(key, card, st.session_state.cards, idx)
-                    response = st.radio(f"Choose the {target_language} translation", options, key=f"choice_review_{idx}", label_visibility="collapsed")
-                    submitted = st.button("Check answer", key=f"check_review_{idx}", type="primary", use_container_width=True)
+                    response = st.radio(f"Choose the {target_language} translation", options, key=f"choice_review_{idx}", index=None, label_visibility="collapsed")
+                    submitted = st.button("Check answer", key=f"check_review_{idx}", type="primary", use_container_width=True, disabled=response is None)
                 if submitted:
-                    if not response.strip():
+                    if not response or not response.strip():
                         st.warning("Type an answer or choose an option first.")
                     else:
                         st.session_state.review_correct = normalize(response) == normalize(card["hr"])
@@ -1621,7 +1622,7 @@ else:
         dont_know_submitted = False
         typed_input_form = False
         if ex["type"] in ("multiple_choice", "comprehension"):
-            answer = st.radio("Choose one", ex["options"], key=f"choice_{idx}", label_visibility="collapsed", disabled=st.session_state.checked is not None)
+            answer = st.radio("Choose one", ex["options"], key=f"choice_{idx}", index=None, label_visibility="collapsed", disabled=st.session_state.checked is not None)
         elif ex["type"] == "speak":
             speech_key = f"speech-{st.session_state.lesson_id}-{st.session_state.lesson_attempts}-{idx}"
             speech_result = speech_component(lang=COURSES[active_course]["locale"], key=speech_key)
@@ -1690,7 +1691,7 @@ else:
                 answer = ""
         st.caption("Scoring: +10 XP for each correct answer.")
         if st.session_state.checked is None:
-            has_answer = bool(answer) if isinstance(answer, list) else bool(answer.strip())
+            has_answer = bool(answer) if isinstance(answer, list) else bool(str(answer or "").strip())
             submitted = typed_form_submitted if typed_input_form else st.button("Check answer", type="primary", use_container_width=True, disabled=not has_answer)
             if dont_know_submitted:
                 expected = " ".join(ex["answer"]) if ex["type"] == "reorder_words" else ex["answer"]
