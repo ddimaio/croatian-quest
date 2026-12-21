@@ -1,0 +1,120 @@
+{
+  "id": "it-lesson-22-restaurant",
+  "number": 22,
+  "title": "Order at a restaurant",
+  "topic": "Food and polite requests",
+  "lesson_type": "grammar",
+  "difficulty": 4,
+  "level": "A1",
+  "description": "Order a meal and make a polite request at a restaurant.",
+  "vocabulary": [
+    {
+      "hr": "Il menù",
+      "en": "The menu"
+    },
+    {
+      "hr": "La zuppa",
+      "en": "The soup"
+    },
+    {
+      "hr": "Il primo",
+      "en": "The first course"
+    },
+    {
+      "hr": "Il secondo",
+      "en": "The main course"
+    },
+    {
+      "hr": "Senza carne",
+      "en": "Without meat"
+    },
+    {
+      "hr": "Acqua naturale",
+      "en": "Still water"
+    },
+    {
+      "hr": "Vorrei…",
+      "en": "I would like…"
+    },
+    {
+      "hr": "Il conto, per favore",
+      "en": "The bill, please"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “Il menù” mean?",
+      "options": [
+        "The menu",
+        "The soup",
+        "The first course",
+        "The main course"
+      ],
+      "answer": "The menu"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "The soup",
+      "answer": "La zuppa"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "Il primo",
+      "answer": "The first course"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "___ una zuppa, per favore. (I would like a soup, please.)",
+      "answer": "Vorrei"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “I would like soup and water, please.”",
+      "words": [
+        "per",
+        "e",
+        "acqua,",
+        "zuppa",
+        "Vorrei",
+        "favore."
+      ],
+      "answer": [
+        "Vorrei",
+        "zuppa",
+        "e",
+        "acqua,",
+        "per",
+        "favore."
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Order politely: Vorrei il menù, per favore.",
+      "answer": "Vorrei il menù, per favore."
+    },
+    {
+      "type": "comprehension",
+      "passage": "Giulia ordina il primo, una zuppa, e acqua naturale. Non mangia carne.",
+      "prompt": "What does Giulia order to drink?",
+      "options": [
+        "Still water",
+        "Coffee",
+        "Juice"
+      ],
+      "answer": "Still water"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Cliente: Buonasera. Vorrei il menù, per favore.\nCameriere: Certo. Cosa desidera?\nCliente: Vorrei una zuppa senza carne e acqua naturale.\nCameriere: Va bene. Il conto alla fine?",
+      "prompt": "What does the customer order?",
+      "options": [
+        "Soup without meat and still water",
+        "Meat and juice",
+        "Pasta and coffee"
+      ],
+      "answer": "Soup without meat and still water"
+    }
+  ],
+  "grammar_note": "Vorrei means “I would like” and is a polite way to order: Vorrei una zuppa, per favore. Use senza for “without”: senza carne."
+}
