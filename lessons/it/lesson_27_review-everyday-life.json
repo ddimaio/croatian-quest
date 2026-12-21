@@ -1,0 +1,42 @@
+{
+  "id": "it-lesson-27-review-everyday-life",
+  "number": 27,
+  "title": "Review: everyday plans and travel",
+  "topic": "Cumulative review",
+  "lesson_type": "review",
+  "difficulty": 5,
+  "level": "A1+",
+  "description": "Review due words from the course in a short conversation about travel.",
+  "vocabulary": [],
+  "exercises": [],
+  "dialogue": {
+    "context": "A traveler checks in and makes plans for the next day.",
+    "lines": [
+      {
+        "speaker": "Ospite",
+        "text": "Ho una prenotazione per una notte."
+      },
+      {
+        "speaker": "Receptionist",
+        "text": "Ecco la chiave. La colazione è inclusa."
+      },
+      {
+        "speaker": "Ospite",
+        "text": "Grazie. Dov'è la farmacia?"
+      },
+      {
+        "speaker": "Receptionist",
+        "text": "È vicina. Vada sempre dritto e poi a destra."
+      }
+    ],
+    "question": {
+      "prompt": "What is included with the hotel stay?",
+      "options": [
+        "Breakfast",
+        "Lunch",
+        "A train ticket"
+      ],
+      "answer": "Breakfast"
+    }
+  }
+}
