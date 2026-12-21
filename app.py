@@ -1728,7 +1728,7 @@ else:
                         key=f"answer_{st.session_state.lesson_id}_{st.session_state.lesson_attempts}_{idx}",
                         placeholder="Type your answer…",
                     )
-                    if ex["type"] in ("translate_en_to_hr", "translate_hr_to_en"):
+                    if ex["type"] in ("translate_en_to_hr", "translate_hr_to_en", "fill_blank"):
                         check_col, unknown_col = st.columns(2)
                         with check_col:
                             typed_form_submitted = st.form_submit_button("Check answer", type="primary", use_container_width=True)
