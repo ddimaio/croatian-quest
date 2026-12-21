@@ -1,0 +1,114 @@
+{
+  "id": "it-lesson-26-weather-plans",
+  "number": 26,
+  "title": "Weather and weekend plans",
+  "topic": "Weather and making plans",
+  "lesson_type": "vocabulary",
+  "difficulty": 5,
+  "level": "A1+",
+  "description": "Describe the weather and make a plan for tomorrow.",
+  "vocabulary": [
+    {
+      "hr": "Il tempo",
+      "en": "The weather"
+    },
+    {
+      "hr": "C'è il sole",
+      "en": "It is sunny"
+    },
+    {
+      "hr": "È nuvoloso",
+      "en": "It is cloudy"
+    },
+    {
+      "hr": "Piove",
+      "en": "It is raining"
+    },
+    {
+      "hr": "Fa freddo",
+      "en": "It is cold"
+    },
+    {
+      "hr": "Fa caldo",
+      "en": "It is warm / hot"
+    },
+    {
+      "hr": "C'è vento",
+      "en": "It is windy"
+    },
+    {
+      "hr": "Forse",
+      "en": "Maybe"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “Il tempo” mean?",
+      "options": [
+        "The weather",
+        "It is sunny",
+        "It is cloudy",
+        "It is raining"
+      ],
+      "answer": "The weather"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "It is sunny",
+      "answer": "C'è il sole"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "È nuvoloso",
+      "answer": "It is cloudy"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Oggi ___ freddo. (It is cold today.)",
+      "answer": "fa"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “Maybe we will go tomorrow.”",
+      "words": [
+        "domani.",
+        "Forse",
+        "andiamo"
+      ],
+      "answer": [
+        "Forse",
+        "andiamo",
+        "domani."
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Say: Oggi c'è il sole e fa caldo.",
+      "answer": "Oggi c'è il sole e fa caldo."
+    },
+    {
+      "type": "comprehension",
+      "passage": "Oggi è nuvoloso e fa freddo. Domani c'è il sole, quindi Anna vuole andare al mare.",
+      "prompt": "What will the weather be like tomorrow?",
+      "options": [
+        "Sunny",
+        "Windy",
+        "Rainy"
+      ],
+      "answer": "Sunny"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Luca: Che tempo fa oggi?\nAnna: È nuvoloso e piove.\nLuca: E domani?\nAnna: Forse c'è il sole. Possiamo fare una passeggiata.",
+      "prompt": "What might they do tomorrow?",
+      "options": [
+        "Go for a walk",
+        "Visit a doctor",
+        "Check into a hotel"
+      ],
+      "answer": "Go for a walk"
+    }
+  ],
+  "grammar_note": "For weather, use fa with temperature: fa freddo (it is cold), fa caldo (it is hot). Use c'è il sole (it is sunny) and piove (it is raining)."
+}
