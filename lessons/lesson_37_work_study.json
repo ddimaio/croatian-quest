@@ -1,0 +1,116 @@
+{
+  "id": "lesson-37-work-study",
+  "number": 37,
+  "title": "Work and study plans",
+  "topic": "Obligations and schedules",
+  "lesson_type": "grammar",
+  "difficulty": 5,
+  "level": "A1+",
+  "description": "Talk about what you need to do and when you have time.",
+  "vocabulary": [
+    {
+      "hr": "Moram",
+      "en": "I have to / must"
+    },
+    {
+      "hr": "Moraš",
+      "en": "You have to / must"
+    },
+    {
+      "hr": "Raditi",
+      "en": "To work"
+    },
+    {
+      "hr": "Učiti",
+      "en": "To study"
+    },
+    {
+      "hr": "Raspored",
+      "en": "Schedule"
+    },
+    {
+      "hr": "Puno posla",
+      "en": "A lot of work"
+    },
+    {
+      "hr": "Pauza",
+      "en": "Break"
+    },
+    {
+      "hr": "Sljedeći tjedan",
+      "en": "Next week"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “Moram” mean?",
+      "options": [
+        "I have to / must",
+        "You have to / must",
+        "To work",
+        "To study"
+      ],
+      "answer": "I have to / must"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "You have to / must",
+      "answer": "Moraš"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "Raditi",
+      "answer": "To work"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Moram ___ hrvatski danas. (I have to study Croatian today.)",
+      "answer": "učiti"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “I have a lot of work today.”",
+      "words": [
+        "posla",
+        "puno",
+        "danas.",
+        "Imam"
+      ],
+      "answer": [
+        "Imam",
+        "puno",
+        "posla",
+        "danas."
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Say: Moram raditi, ali sutra imam vremena.",
+      "answer": "Moram raditi, ali sutra imam vremena."
+    },
+    {
+      "type": "comprehension",
+      "passage": "Luka ima puno posla ovaj tjedan. Danas mora raditi, ali u petak ima vremena za učenje.",
+      "prompt": "When does Luka have time to study?",
+      "options": [
+        "On Friday",
+        "Today",
+        "Next week"
+      ],
+      "answer": "On Friday"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Ana: Imaš li vremena danas?\nLuka: Danas moram raditi. Imam puno posla.\nAna: A sutra?\nLuka: Sutra imam pauzu. Možemo učiti zajedno.",
+      "prompt": "When can they study together?",
+      "options": [
+        "Tomorrow",
+        "Today",
+        "Next week"
+      ],
+      "answer": "Tomorrow"
+    }
+  ],
+  "grammar_note": "Morati means “must / have to”: moram, moraš, mora. Follow it with an infinitive: Moram raditi (I have to work). Imam vremena means “I have time.”"
+}
