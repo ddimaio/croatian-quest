@@ -1,0 +1,116 @@
+{
+  "id": "it-lesson-23-health",
+  "number": 23,
+  "title": "At the pharmacy",
+  "topic": "Health and common symptoms",
+  "lesson_type": "vocabulary",
+  "difficulty": 4,
+  "level": "A1",
+  "description": "Describe a common symptom and ask for help.",
+  "vocabulary": [
+    {
+      "hr": "Mi fa male la testa",
+      "en": "My head hurts"
+    },
+    {
+      "hr": "Mi fa male la gola",
+      "en": "My throat hurts"
+    },
+    {
+      "hr": "Il medico",
+      "en": "The doctor"
+    },
+    {
+      "hr": "La farmacia",
+      "en": "The pharmacy"
+    },
+    {
+      "hr": "Ho bisogno di aiuto",
+      "en": "I need help"
+    },
+    {
+      "hr": "Ho la febbre",
+      "en": "I have a fever"
+    },
+    {
+      "hr": "La medicina",
+      "en": "The medicine"
+    },
+    {
+      "hr": "La ricetta",
+      "en": "The prescription"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “Mi fa male la testa” mean?",
+      "options": [
+        "My head hurts",
+        "My throat hurts",
+        "The doctor",
+        "The pharmacy"
+      ],
+      "answer": "My head hurts"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "My throat hurts",
+      "answer": "Mi fa male la gola"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "Il medico",
+      "answer": "The doctor"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Mi fa male la ___. (My throat hurts.)",
+      "answer": "gola"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “I need help.”",
+      "words": [
+        "aiuto.",
+        "bisogno",
+        "Ho",
+        "di"
+      ],
+      "answer": [
+        "Ho",
+        "bisogno",
+        "di",
+        "aiuto."
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Say: Ho la febbre e mi fa male la gola.",
+      "answer": "Ho la febbre e mi fa male la gola."
+    },
+    {
+      "type": "comprehension",
+      "passage": "Paolo ha la febbre e gli fa male la testa. Va dal medico e poi in farmacia.",
+      "prompt": "Where does Paolo go after seeing the doctor?",
+      "options": [
+        "To the pharmacy",
+        "To the station",
+        "To the restaurant"
+      ],
+      "answer": "To the pharmacy"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Paziente: Buongiorno. Mi fa male la gola e ho la febbre.\nFarmacista: Ha una ricetta?\nPaziente: No. Ho bisogno di aiuto.\nFarmacista: Parli con il medico, per favore.",
+      "prompt": "What hurts?",
+      "options": [
+        "The patient's throat",
+        "The patient's arm",
+        "The patient's foot"
+      ],
+      "answer": "The patient's throat"
+    }
+  ],
+  "grammar_note": "Use mi fa male with one body part: Mi fa male la testa (My head hurts). Use ho when describing a condition: Ho la febbre (I have a fever)."
+}
