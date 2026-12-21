@@ -576,6 +576,45 @@ def add_lesson_words(lesson):
             st.session_state.cards[key]["en"] = word["en"]
 
 
+def opening_dialogue_words(lesson, lessons):
+    """Use every lesson vocabulary item; reviews recap material since the prior review."""
+    words = list(lesson.get("vocabulary", []))
+    if words or lesson.get("lesson_type") != "review":
+        return words
+    earlier_reviews = [
+        item["number"] for item in lessons.values()
+        if item.get("lesson_type") == "review" and item["number"] < lesson["number"]
+    ]
+    previous_review_number = max(earlier_reviews, default=0)
+    recap_lessons = sorted(
+        (
+            item for item in lessons.values()
+            if previous_review_number < item["number"] < lesson["number"]
+            and item.get("lesson_type") != "review"
+        ),
+        key=lambda item: item["number"],
+    )
+    return [word for item in recap_lessons for word in item.get("vocabulary", [])]
+
+
+def render_opening_dialogue(lesson, lessons, target_language):
+    words = opening_dialogue_words(lesson, lessons)
+    if not words:
+        return
+    st.markdown("### 💬 Opening dialogue")
+    st.caption("A short word-by-word conversation introduces every word in this lesson. Reviews revisit the words since the previous review.")
+    st.markdown(f"**{target_language}** &nbsp;&nbsp; | &nbsp;&nbsp; **English translation**", unsafe_allow_html=True)
+    for index, word in enumerate(words):
+        left, right = st.columns([1, 1])
+        speaker = "Ana" if index % 2 == 0 else "Luka"
+        target_text = str(word.get("hr", "")).strip()
+        translation = str(word.get("en", "")).strip()
+        with left:
+            st.markdown(f"**{speaker}:** {html.escape(target_text)}")
+        with right:
+            st.markdown(html.escape(translation))
+
+
 def begin_review(lesson_id=None):
     # A new review session should start with blank typing and choice widgets.
     for widget_key in list(st.session_state.keys()):
@@ -1476,6 +1515,8 @@ else:
     idx = st.session_state.index
     st.markdown(f"**{lesson['number']:02d} · {lesson['title']}**  ·  {lesson['topic']}")
     st.markdown(f"Difficulty {lesson['difficulty']}/5 · {lesson['lesson_type'].title()}")
+    if idx == 0:
+        render_opening_dialogue(lesson, st.session_state.lessons, COURSES[active_course]["name"])
     if lesson.get("grammar_note"):
         with st.expander("Grammar note", expanded=True): st.write(lesson["grammar_note"])
     if idx >= total:
@@ -1574,6 +1615,7 @@ else:
             elif revealed_count >= letter_count:
                 st.caption("All letters revealed.")
         typed_form_submitted = False
+        dont_know_submitted = False
         typed_input_form = False
         if ex["type"] in ("multiple_choice", "comprehension"):
             answer = st.radio("Choose one", ex["options"], key=f"choice_{idx}", label_visibility="collapsed", disabled=st.session_state.checked is not None)
@@ -1632,7 +1674,14 @@ else:
                         key=f"answer_{st.session_state.lesson_id}_{st.session_state.lesson_attempts}_{idx}",
                         placeholder="Type your answer…",
                     )
-                    typed_form_submitted = st.form_submit_button("Check answer", type="primary", use_container_width=True)
+                    if ex["type"] in ("translate_en_to_hr", "translate_hr_to_en"):
+                        check_col, unknown_col = st.columns(2)
+                        with check_col:
+                            typed_form_submitted = st.form_submit_button("Check answer", type="primary", use_container_width=True)
+                        with unknown_col:
+                            dont_know_submitted = st.form_submit_button("I don't know", use_container_width=True)
+                    else:
+                        typed_form_submitted = st.form_submit_button("Check answer", type="primary", use_container_width=True)
                 typed_input_form = True
             else:
                 answer = ""
@@ -1640,7 +1689,12 @@ else:
         if st.session_state.checked is None:
             has_answer = bool(answer) if isinstance(answer, list) else bool(answer.strip())
             submitted = typed_form_submitted if typed_input_form else st.button("Check answer", type="primary", use_container_width=True, disabled=not has_answer)
-            if submitted:
+            if dont_know_submitted:
+                expected = " ".join(ex["answer"]) if ex["type"] == "reorder_words" else ex["answer"]
+                st.session_state.checked = {"correct": False, "given": "", "dont_know": True}
+                save_progress()
+                st.rerun()
+            elif submitted:
                 if not has_answer:
                     st.warning("Type an answer or complete the exercise first.")
                 else:
@@ -1658,9 +1712,12 @@ else:
                     save_progress(); st.rerun()
         else:
             result = st.session_state.checked
-            if result["correct"]: st.success("Correct! +10 XP 🎉")
+            expected = " ".join(ex["answer"]) if ex["type"] == "reorder_words" else ex["answer"]
+            if result["correct"]:
+                st.success("Correct! +10 XP 🎉")
+            elif result.get("dont_know"):
+                st.info(f"No problem — the answer is: **{expected}**")
             else:
-                expected = " ".join(ex["answer"]) if ex["type"] == "reorder_words" else ex["answer"]
                 st.error(f"Not quite. The answer is: **{expected}**")
             if ex.get("hint"): st.caption(f"💡 {ex['hint']}")
             spoken = None
