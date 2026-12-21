@@ -1,0 +1,42 @@
+{
+  "id": "lesson-31-review-plans-possessions-food",
+  "number": 31,
+  "title": "Review: plans, family, and food",
+  "topic": "Cumulative review",
+  "lesson_type": "review",
+  "difficulty": 5,
+  "level": "A1+",
+  "description": "Review due words and use them in a short everyday conversation.",
+  "vocabulary": [],
+  "exercises": [],
+  "dialogue": {
+    "context": "Meeting for lunch and deciding whose things are on the table.",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "text": "Vidimo se sutra u podne?"
+      },
+      {
+        "speaker": "Luka",
+        "text": "Može. Gdje ćemo ručati?"
+      },
+      {
+        "speaker": "Ana",
+        "text": "U restoranu. Ovo je moj jelovnik, a tvoja knjiga je ovdje."
+      },
+      {
+        "speaker": "Luka",
+        "text": "Hvala. Naručit ću juhu i salatu, molim."
+      }
+    ],
+    "question": {
+      "prompt": "What will Luka order?",
+      "options": [
+        "Soup and salad",
+        "Coffee and cake",
+        "A sandwich"
+      ],
+      "answer": "Soup and salad"
+    }
+  }
+}
