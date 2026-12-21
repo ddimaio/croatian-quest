@@ -1,0 +1,117 @@
+{
+  "id": "lesson-28-time-plans",
+  "number": 28,
+  "title": "Make a plan",
+  "topic": "Times and appointments",
+  "lesson_type": "vocabulary",
+  "difficulty": 5,
+  "level": "A1+",
+  "description": "Arrange a simple meeting and say when you will meet.",
+  "vocabulary": [
+    {
+      "hr": "Danas",
+      "en": "Today"
+    },
+    {
+      "hr": "Sutra",
+      "en": "Tomorrow"
+    },
+    {
+      "hr": "U koliko sati?",
+      "en": "At what time?"
+    },
+    {
+      "hr": "Ujutro",
+      "en": "In the morning"
+    },
+    {
+      "hr": "Poslijepodne",
+      "en": "In the afternoon"
+    },
+    {
+      "hr": "Navečer",
+      "en": "In the evening"
+    },
+    {
+      "hr": "Sastanak",
+      "en": "Meeting / appointment"
+    },
+    {
+      "hr": "Vidimo se",
+      "en": "See you"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “Danas” mean?",
+      "options": [
+        "Today",
+        "Tomorrow",
+        "At what time?",
+        "In the morning"
+      ],
+      "answer": "Today"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "Tomorrow",
+      "answer": "Sutra"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "U koliko sati?",
+      "answer": "At what time?"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Vidimo se ___! (See you tomorrow!)",
+      "answer": "sutra"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “See you tomorrow at eight.”",
+      "words": [
+        "osam.",
+        "u",
+        "sutra",
+        "Vidimo",
+        "se"
+      ],
+      "answer": [
+        "Vidimo",
+        "se",
+        "sutra",
+        "u",
+        "osam."
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Say: Vidimo se sutra u osam.",
+      "answer": "Vidimo se sutra u osam."
+    },
+    {
+      "type": "comprehension",
+      "passage": "Ana ima sastanak sutra ujutro. Sastanak je u devet sati.",
+      "prompt": "When is Ana's meeting?",
+      "options": [
+        "Tomorrow morning",
+        "This evening",
+        "This afternoon"
+      ],
+      "answer": "Tomorrow morning"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Ana: Imaš li vremena sutra?\nLuka: Da. U koliko sati?\nAna: U osam navečer.\nLuka: Odlično. Vidimo se sutra!",
+      "prompt": "When will Ana and Luka meet?",
+      "options": [
+        "Tomorrow at eight in the evening",
+        "Today in the morning",
+        "Tomorrow at nine"
+      ],
+      "answer": "Tomorrow at eight in the evening"
+    }
+  ]
+}
