@@ -1,0 +1,116 @@
+{
+  "id": "lesson-29-possessives",
+  "number": 29,
+  "title": "Whose is it?",
+  "topic": "Possessive adjectives",
+  "lesson_type": "grammar",
+  "difficulty": 5,
+  "level": "A1+",
+  "description": "Use possessives and match them to the noun.",
+  "vocabulary": [
+    {
+      "hr": "Moj",
+      "en": "My (masculine noun)"
+    },
+    {
+      "hr": "Moja",
+      "en": "My (feminine noun)"
+    },
+    {
+      "hr": "Moje",
+      "en": "My (neuter noun)"
+    },
+    {
+      "hr": "Tvoj",
+      "en": "Your (masculine noun)"
+    },
+    {
+      "hr": "Tvoja",
+      "en": "Your (feminine noun)"
+    },
+    {
+      "hr": "Naš",
+      "en": "Our (masculine noun)"
+    },
+    {
+      "hr": "Naša",
+      "en": "Our (feminine noun)"
+    },
+    {
+      "hr": "Čiji?",
+      "en": "Whose? (masculine)"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “Moj” mean?",
+      "options": [
+        "My (masculine noun)",
+        "My (feminine noun)",
+        "My (neuter noun)",
+        "Your (masculine noun)"
+      ],
+      "answer": "My (masculine noun)"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "My (feminine noun)",
+      "answer": "Moja"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "Moje",
+      "answer": "My (neuter noun)"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "___ knjiga je nova. (My book is new.)",
+      "answer": "Moja"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “This is my book.”",
+      "words": [
+        "knjiga.",
+        "moja",
+        "Ovo",
+        "je"
+      ],
+      "answer": [
+        "Ovo",
+        "je",
+        "moja",
+        "knjiga."
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Say: Ovo je moja knjiga.",
+      "answer": "Ovo je moja knjiga."
+    },
+    {
+      "type": "comprehension",
+      "passage": "Ovo je moj brat Ivan. Ovo je moja sestra Ana. Naša obitelj živi u Splitu.",
+      "prompt": "Who is Ivan?",
+      "options": [
+        "Ana's brother",
+        "Ana's father",
+        "Ana's friend"
+      ],
+      "answer": "Ana's brother"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Ana: Čija je ovo knjiga?\nLuka: To je moja knjiga.\nAna: A čiji je pas?\nLuka: To je naš pas.",
+      "prompt": "Whose dog is it?",
+      "options": [
+        "Luka's and Ana's",
+        "Only Ana's",
+        "Their neighbor's"
+      ],
+      "answer": "Luka's and Ana's"
+    }
+  ],
+  "grammar_note": "Possessive adjectives agree with the noun they describe: moj pas (my dog), moja knjiga (my book), moje dijete (my child). Tvoj means your; naš means our."
+}
