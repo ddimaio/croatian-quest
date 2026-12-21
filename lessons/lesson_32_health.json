@@ -70,14 +70,16 @@
     },
     {
       "type": "reorder_words",
-      "prompt": "Build: “I need medicine.”",
+      "prompt": "Build: “I need medicine, please.”",
       "words": [
-        "lijek.",
+        "lijek,",
+        "molim.",
         "Trebam"
       ],
       "answer": [
         "Trebam",
-        "lijek."
+        "lijek,",
+        "molim."
       ]
     },
     {
