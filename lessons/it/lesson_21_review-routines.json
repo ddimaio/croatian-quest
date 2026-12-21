@@ -1,0 +1,42 @@
+{
+  "id": "it-lesson-21-review-routines",
+  "number": 21,
+  "title": "Review: routines and plans",
+  "topic": "Cumulative review",
+  "lesson_type": "review",
+  "difficulty": 4,
+  "level": "A1",
+  "description": "Review due vocabulary and understand a conversation about meeting after work.",
+  "vocabulary": [],
+  "exercises": [],
+  "dialogue": {
+    "context": "Two friends plan an evening after their daily routines.",
+    "lines": [
+      {
+        "speaker": "Anna",
+        "text": "A che ora torni a casa?"
+      },
+      {
+        "speaker": "Luca",
+        "text": "Alle sei. Poi cucino."
+      },
+      {
+        "speaker": "Anna",
+        "text": "Ci vediamo domani sera?"
+      },
+      {
+        "speaker": "Luca",
+        "text": "Sì, dopo il mio appuntamento."
+      }
+    ],
+    "question": {
+      "prompt": "When does Luca return home?",
+      "options": [
+        "At six",
+        "At seven",
+        "At eight"
+      ],
+      "answer": "At six"
+    }
+  }
+}
