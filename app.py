@@ -1494,9 +1494,17 @@ elif st.session_state.page == "review":
                     st.info(f"Answer: **{card['hr']}**")
                 st.markdown(f"### {html.escape(card['hr'])}")
                 pronunciation_button(card["hr"], f"review-{idx}")
-                st.caption("How well did you remember it?")
-                ratings = st.columns(4)
-                for col, rating, label in zip(ratings, ["again", "hard", "good", "easy"], ["Again", "Hard", "Good", "Easy"]):
+                if st.session_state.review_correct is False:
+                    # A wrong answer is automatically scheduled as "Again".
+                    rating_options = [("again", "Continue")]
+                else:
+                    st.caption("How well did you remember it?")
+                    rating_options = list(zip(
+                        ["again", "hard", "good", "easy"],
+                        ["Again", "Hard", "Good", "Easy"],
+                    ))
+                ratings = st.columns(len(rating_options))
+                for col, (rating, label) in zip(ratings, rating_options):
                     with col:
                         if st.button(label, key=f"rate_{idx}_{rating}", use_container_width=True):
                             now = now_utc()
