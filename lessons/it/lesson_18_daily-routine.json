@@ -1,0 +1,116 @@
+{
+  "id": "it-lesson-18-daily-routine",
+  "number": 18,
+  "title": "A typical day",
+  "topic": "Daily routine and reflexive verbs",
+  "lesson_type": "grammar",
+  "difficulty": 4,
+  "level": "A1",
+  "description": "Describe a simple daily routine with common present-tense verbs.",
+  "vocabulary": [
+    {
+      "hr": "Mi sveglio",
+      "en": "I wake up"
+    },
+    {
+      "hr": "Faccio colazione",
+      "en": "I have breakfast"
+    },
+    {
+      "hr": "Vado al lavoro",
+      "en": "I go to work"
+    },
+    {
+      "hr": "Torno a casa",
+      "en": "I return home"
+    },
+    {
+      "hr": "Cucino",
+      "en": "I cook"
+    },
+    {
+      "hr": "Dormo",
+      "en": "I sleep"
+    },
+    {
+      "hr": "Ogni giorno",
+      "en": "Every day"
+    },
+    {
+      "hr": "Presto",
+      "en": "Early"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "prompt": "What does “Mi sveglio” mean?",
+      "options": [
+        "I wake up",
+        "I have breakfast",
+        "I go to work",
+        "I return home"
+      ],
+      "answer": "I wake up"
+    },
+    {
+      "type": "translate_en_to_hr",
+      "prompt": "I have breakfast",
+      "answer": "Faccio colazione"
+    },
+    {
+      "type": "translate_hr_to_en",
+      "prompt": "Vado al lavoro",
+      "answer": "I go to work"
+    },
+    {
+      "type": "fill_blank",
+      "prompt": "Ogni mattina ___ presto. (Every morning I wake up early.)",
+      "answer": "mi sveglio"
+    },
+    {
+      "type": "reorder_words",
+      "prompt": "Build: “I have breakfast every day.”",
+      "words": [
+        "ogni",
+        "colazione",
+        "Faccio",
+        "giorno."
+      ],
+      "answer": [
+        "Faccio",
+        "colazione",
+        "ogni",
+        "giorno."
+      ]
+    },
+    {
+      "type": "speak",
+      "prompt": "Say: Mi sveglio presto e faccio colazione.",
+      "answer": "Mi sveglio presto e faccio colazione."
+    },
+    {
+      "type": "comprehension",
+      "passage": "Marco si sveglia alle sette. Fa colazione e va al lavoro. La sera torna a casa e cucina.",
+      "prompt": "What does Marco do in the evening?",
+      "options": [
+        "He returns home and cooks",
+        "He goes to work",
+        "He wakes up"
+      ],
+      "answer": "He returns home and cooks"
+    },
+    {
+      "type": "comprehension",
+      "passage": "Anna: A che ora ti svegli?\nLuca: Mi sveglio presto, alle sette.\nAnna: Fai colazione a casa?\nLuca: Sì, poi vado al lavoro.",
+      "prompt": "What time does Luca wake up?",
+      "options": [
+        "At seven",
+        "At eight",
+        "At nine"
+      ],
+      "answer": "At seven"
+    }
+  ],
+  "grammar_note": "Many Italian routine verbs are reflexive: mi sveglio (I wake up), ti svegli (you wake up), si sveglia (he/she wakes up). The reflexive pronoun changes with the subject."
+}
